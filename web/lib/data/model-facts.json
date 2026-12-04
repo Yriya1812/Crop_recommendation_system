@@ -1,0 +1,167 @@
+{
+ "classes": [
+  "apple",
+  "banana",
+  "blackgram",
+  "chickpea",
+  "coconut",
+  "coffee",
+  "cotton",
+  "grapes",
+  "jute",
+  "kidneybeans",
+  "lentil",
+  "maize",
+  "mango",
+  "mothbeans",
+  "mungbean",
+  "muskmelon",
+  "orange",
+  "papaya",
+  "pigeonpeas",
+  "pomegranate",
+  "rice",
+  "watermelon"
+ ],
+ "features": [
+  "N",
+  "P",
+  "K",
+  "temperature",
+  "humidity",
+  "ph",
+  "rainfall"
+ ],
+ "rf": {
+  "n_estimators": 200,
+  "max_depth": null,
+  "min_samples_split": 5,
+  "max_features": "sqrt",
+  "criterion": "gini",
+  "sklearn": "1.7.2",
+  "importance": {
+   "N": 0.1049,
+   "P": 0.1521,
+   "K": 0.1818,
+   "temperature": 0.0722,
+   "humidity": 0.2106,
+   "ph": 0.051,
+   "rainfall": 0.2275
+  }
+ },
+ "dataset": {
+  "rows": 6000,
+  "classes": 22,
+  "per_class_min": 272,
+  "per_class_max": 273
+ },
+ "global": {
+  "N": {
+   "min": 0.0,
+   "max": 142.0,
+   "mean": 50.43
+  },
+  "P": {
+   "min": 3.8,
+   "max": 146.2,
+   "mean": 53.13
+  },
+  "K": {
+   "min": 4.5,
+   "max": 205.5,
+   "mean": 48.2
+  },
+  "temperature": {
+   "min": 7.2,
+   "max": 44.7,
+   "mean": 25.58
+  },
+  "humidity": {
+   "min": 14.0,
+   "max": 100.5,
+   "mean": 71.59
+  },
+  "ph": {
+   "min": 3.2,
+   "max": 10.3,
+   "mean": 6.47
+  },
+  "rainfall": {
+   "min": 19.7,
+   "max": 304.4,
+   "mean": 103.5
+  }
+ },
+ "corr": [
+  [
+   1.0,
+   -0.232,
+   -0.139,
+   0.035,
+   0.187,
+   0.103,
+   0.06
+  ],
+  [
+   -0.232,
+   1.0,
+   0.739,
+   -0.121,
+   -0.124,
+   -0.143,
+   -0.062
+  ],
+  [
+   -0.139,
+   0.739,
+   1.0,
+   -0.153,
+   0.19,
+   -0.177,
+   -0.054
+  ],
+  [
+   0.035,
+   -0.121,
+   -0.153,
+   1.0,
+   0.209,
+   -0.026,
+   -0.028
+  ],
+  [
+   0.187,
+   -0.124,
+   0.19,
+   0.209,
+   1.0,
+   -0.013,
+   0.095
+  ],
+  [
+   0.103,
+   -0.143,
+   -0.177,
+   -0.026,
+   -0.013,
+   1.0,
+   -0.105
+  ],
+  [
+   0.06,
+   -0.062,
+   -0.054,
+   -0.028,
+   0.095,
+   -0.105,
+   1.0
+  ]
+ ],
+ "engine": {
+  "T": 2.06,
+  "accuracy_on_dataset": 0.9937,
+  "agreement_with_rf": 0.9937,
+  "mean_confidence": 0.9792,
+  "rf_mean_confidence": 0.9792
+ }
+}

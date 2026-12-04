@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Node / Next.js (the site lives in web/)
+node_modules/
+web/.next/
+web/out/
+web/node_modules/
+*.tsbuildinfo
+npm-debug.log*
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Scaffold notes that `next dev` regenerates
+web/AGENTS.md
+
+# Exact duplicate of this project (plus a PDF report) kept next to it on disk
+AlgoHub_Task5_Crop_recommendation/
