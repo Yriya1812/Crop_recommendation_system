@@ -22,6 +22,7 @@ Seven soil and weather readings go in. One of 22 crops comes out, with the odds 
   <img alt="Samples" src="https://img.shields.io/badge/samples-6%2C000-9a5b34">
   <img alt="Crops" src="https://img.shields.io/badge/crops-22-e3b23c">
   <img alt="Inputs" src="https://img.shields.io/badge/inputs-7_readings-4f9a5a">
+  <a href="https://crop-recommendation-system-self.vercel.app/"><img alt="Live demo" src="https://img.shields.io/badge/live_demo-online-2f7a45?logo=vercel&logoColor=white"></a>
   <a href="https://github.com/Yriya1812/Crop_recommendation_system/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Yriya1812/Crop_recommendation_system?color=241912"></a>
   <a href="https://github.com/Yriya1812/Crop_recommendation_system/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Yriya1812/Crop_recommendation_system?style=flat&color=e3b23c"></a>
 </p>
@@ -36,7 +37,7 @@ Seven soil and weather readings go in. One of 22 crops comes out, with the odds 
 
 <br>
 
-> **Live demo:** deploy the `web/` folder with the button above, then paste your Vercel address here.
+> **Live demo:** [crop-recommendation-system-self.vercel.app](https://crop-recommendation-system-self.vercel.app/)
 
 ## Contents
 

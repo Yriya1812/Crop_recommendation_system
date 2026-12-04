@@ -16,7 +16,7 @@ import { clamp } from "@/lib/scene";
 import { hasLiveApi } from "@/lib/api";
 import { openCrop } from "@/lib/scroll";
 import CountUp from "./CountUp";
-import CropMark from "./CropMark";
+import CropSwatch from "./CropSwatch";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -45,10 +45,7 @@ export default function Report({ result, reading }: { result: Prediction; readin
     >
       <div className="flex items-start justify-between gap-5">
         <div className="min-w-0">
-          <p className="flex items-center gap-2.5 text-[1.05rem] italic text-ink-2">
-            <CropMark id={result.crop} className="h-8 w-8" />
-            Best match for this field
-          </p>
+          <p className="text-[1.05rem] italic text-ink-2">Best match for this field</p>
           <h3 className="display-lg mt-3 text-[clamp(3.2rem,8vw,5.6rem)]" key={result.crop}>
             <span className="sr-only">{meta.name}</span>
             <span aria-hidden="true" className="inline-flex flex-wrap">
@@ -86,9 +83,9 @@ export default function Report({ result, reading }: { result: Prediction; readin
                 <button
                   type="button"
                   onClick={() => openCrop(r.crop)}
-                  className="flex items-center gap-2 text-left font-display font-semibold underline-offset-4 hover:underline"
+                  className="flex items-center gap-2.5 text-left font-display font-semibold underline-offset-4 hover:underline"
                 >
-                  <CropMark id={r.crop} className="h-6 w-6" />
+                  <CropSwatch id={r.crop} className="h-2.5 w-2.5" />
                   {m.name}
                 </button>
                 <div className="h-3 overflow-hidden rounded-full bg-ink/10">

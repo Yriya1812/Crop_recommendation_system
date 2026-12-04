@@ -21,7 +21,7 @@ import {
 } from "@/lib/crops";
 import { clamp } from "@/lib/scene";
 import { loadIntoAdvisor, lockScroll } from "@/lib/scroll";
-import CropMark from "./CropMark";
+import CropSwatch from "./CropSwatch";
 import StrataEdge from "./StrataEdge";
 import Words from "./Words";
 
@@ -159,10 +159,10 @@ function Tile({ id, onOpen }: { id: string; onOpen: (id: string) => void }) {
       aria-label={`${m.name}, ${m.category}. Open details.`}
     >
       <div className="flex items-start justify-between gap-3">
-        <CropMark id={id} className="h-14 w-14 shadow-[0_6px_16px_-8px_rgba(0,0,0,0.45)]" />
-        <span className="pt-1 text-[0.92rem] italic text-ink-2">{m.category}</span>
+        <CropSwatch id={id} className="mt-2 h-1.5 w-10" />
+        <span className="text-[0.92rem] italic leading-none text-ink-2">{m.category}</span>
       </div>
-      <h3 className="mt-4 font-display text-[1.55rem] font-bold leading-none tracking-tight">{m.name}</h3>
+      <h3 className="mt-7 font-display text-[1.7rem] font-bold leading-none tracking-tight">{m.name}</h3>
       <p className="mt-2 min-h-[2.9rem] text-[0.98rem] leading-snug text-ink-2">Does best with {traits}.</p>
 
       <div className="mt-3 flex h-12 items-end gap-[5px] border-b border-ink/20 pb-px" aria-hidden="true">
@@ -254,8 +254,8 @@ function CropDialog({ id, onClose }: { id: string; onClose: () => void }) {
         >
           <div className="flex items-start justify-between gap-4">
             <div className="flex items-center gap-4 sm:gap-5">
-              <CropMark id={id} className="h-[4.5rem] w-[4.5rem] sm:h-24 sm:w-24" />
               <div>
+                <CropSwatch id={id} className="mb-4 h-1.5 w-16" />
                 <p className="text-[1.05rem] italic text-ink-2">
                   {m.category}, {s._count} samples in the data
                 </p>

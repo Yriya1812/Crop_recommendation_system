@@ -13,7 +13,7 @@ import {
 import { surprise, type Prediction } from "@/lib/predict";
 import { clamp } from "@/lib/scene";
 import { scrollToId } from "@/lib/scroll";
-import CropMark from "./CropMark";
+import CropSwatch from "./CropSwatch";
 import FieldScene from "./FieldScene";
 import Report from "./Report";
 import StrataEdge from "./StrataEdge";
@@ -157,13 +157,13 @@ export default function Advisor() {
                     type="button"
                     onClick={() => applyPreset(p.id)}
                     aria-pressed={label === p.id}
-                    className={`inline-flex shrink-0 items-center gap-2 rounded-full border py-1.5 pl-2 pr-4 font-display text-[0.95rem] font-semibold transition-colors ${
+                    className={`inline-flex shrink-0 items-center gap-2.5 rounded-full border px-4 py-2 font-display text-[0.95rem] font-semibold transition-colors ${
                       label === p.id
                         ? "border-wheat bg-wheat text-humus"
                         : "border-straw/25 text-straw hover:border-wheat hover:text-wheat-2"
                     }`}
                   >
-                    <CropMark id={p.id} className="h-5 w-5" />
+                    <CropSwatch id={p.id} className="h-2 w-2" />
                     {p.label}
                   </button>
                 ))}

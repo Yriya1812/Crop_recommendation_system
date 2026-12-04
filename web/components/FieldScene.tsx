@@ -9,7 +9,7 @@ import {
 } from "motion/react";
 import { useEffect, useMemo } from "react";
 import { cropMeta, type Reading } from "@/lib/crops";
-import CropMark from "./CropMark";
+import CropSwatch from "./CropSwatch";
 import { clamp, cloudColor, seeded, skyGradient, sunColor, wavePath } from "@/lib/scene";
 
 const W = 520;
@@ -348,8 +348,8 @@ export default function FieldScene({ values, crop, confidence, scanning, classNa
             exit={{ opacity: 0, y: -6, scale: 0.9 }}
             transition={{ type: "spring", stiffness: 240, damping: 20, delay: 0.25 }}
           >
-            <div className="flex items-center gap-2 rounded-full bg-[#fbf6e8] py-1.5 pl-2 pr-4 text-ink shadow-[0_10px_30px_-8px_rgba(0,0,0,0.55)]">
-              <CropMark id={meta.id} className="h-8 w-8" />
+            <div className="flex items-center gap-2 rounded-full bg-[#fbf6e8] py-2.5 pl-4 pr-4 text-ink shadow-[0_10px_30px_-8px_rgba(0,0,0,0.55)]">
+              <CropSwatch id={meta.id} className="h-2.5 w-2.5" />
               <span className="font-display text-[1.02rem] font-bold leading-none tracking-tight">
                 {meta.name}
               </span>
